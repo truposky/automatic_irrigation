@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": "../../../remote-control-fountain/firmware/remote-control"
+		},
+		{
+			"name": "automatic-irrigation-fw",
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"*.tcc": "cpp",
+			"fstream": "cpp",
+			"string": "cpp"
+		}
+	}
+}
